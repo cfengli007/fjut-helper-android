@@ -1,15 +1,15 @@
 {
-  "version": "2.6.0",
-  "versionCode": 49,
-  "notes": "【通用】\n- 桌面卡片正式版：今日课程、今日课程剩余课程、近期安排（考试 / 最近出分 / 校历）。\n- 卡片跟随系统深浅色自动切换，也可在 App 里强制浅色 / 深色。\n- 点卡片任意位置进入对应页面；近期安排按最紧迫事项跳转（考试 > 成绩 > 校历）。\n- 演示模式：登录页「先逛逛」或设置里开启，用本地假数据预览全部功能。\n\n【安卓】\n- 卡片支持卡内上下滑动，一屏放不下时可滚动查看全部课程与事项。\n- 卡片渲染改用 Android 12 起官方推荐的集合打包方式，不再依赖跨进程适配器，\n  彻底解决了此前「加载窗口小部件失败」「只有标题能点」「标签被拉长」等问题。\n- 卡片背景、圆角、竖条与鸿蒙版完全一致。\n\n【鸿蒙】\n- 卡片名称在系统卡片中心显示为「今日课程」「近期安排」。",
+  "version": "2.6.1",
+  "versionCode": 51,
   "publishedAt": "2026-12-04",
-  "apkUrlArm64": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/apk/fjut-helper-v2.6.0-arm64-v8a.apk",
-  "apkUrlArm64Fallback": "https://github.com/cfengli007/fjut-helper-android/releases/download/v2.6.0/fjut-helper-v2.6.0-arm64-v8a.apk",
-  "apkUrlArmeabiV7a": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/apk/fjut-helper-v2.6.0-armeabi-v7a.apk",
-  "apkUrlArmeabiV7aFallback": "https://github.com/cfengli007/fjut-helper-android/releases/download/v2.6.0/fjut-helper-v2.6.0-armeabi-v7a.apk",
-  "apkUrl": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/apk/fjut-helper-v2.6.0-arm64-v8a.apk",
-  "apkUrlFallback": "https://github.com/cfengli007/fjut-helper-android/releases/download/v2.6.0/fjut-helper-v2.6.0-arm64-v8a.apk",
-  "sha256": "c46f6e17328a2f9a146c147c0c7ed1c7fbca1493ba23b41b53bce5398a92562a",
-  "sha256Arm64": "c46f6e17328a2f9a146c147c0c7ed1c7fbca1493ba23b41b53bce5398a92562a",
-  "sha256ArmeabiV7a": "2d92af590a75f23e4df764f030e44852c2769bcbf5bfc88eff3e400b3acdd080"
+  "notes": "- 修复卡片内滑动时被误判为点击、直接跳页的问题。\n- 修复点击卡片未跳到目标页面的问题：热启动时页面切换不生效，\n  近期安排卡也会错误地停在课表页。\n- 卡片列表改为按官方推荐方式处理行点击，滑动与点击互不干扰。\n\n---\n- 设置页新增调试模式：连点 7 次版本号开启，诊断相关功能（导出诊断报告、卡片诊断）归入其中，默认隐藏；移除长按版本号的重复入口。",
+  "apkUrlArm64": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/apk/fjut-helper-v2.6.1-arm64-v8a.apk",
+  "apkUrlArm64Fallback": "https://github.com/cfengli007/fjut-helper-android/releases/download/v2.6.1/fjut-helper-v2.6.1-arm64-v8a.apk",
+  "apkUrlArmeabiV7a": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/apk/fjut-helper-v2.6.1-armeabi-v7a.apk",
+  "apkUrlArmeabiV7aFallback": "https://github.com/cfengli007/fjut-helper-android/releases/download/v2.6.1/fjut-helper-v2.6.1-armeabi-v7a.apk",
+  "apkUrl": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/apk/fjut-helper-v2.6.1-arm64-v8a.apk",
+  "apkUrlFallback": "https://github.com/cfengli007/fjut-helper-android/releases/download/v2.6.1/fjut-helper-v2.6.1-arm64-v8a.apk",
+  "sha256": "f20b0f45d815bcfc6685da0666b11ba0288ee6c98c39c8958769dc76ef269411",
+  "sha256Arm64": "f20b0f45d815bcfc6685da0666b11ba0288ee6c98c39c8958769dc76ef269411",
+  "sha256ArmeabiV7a": "59a9255664d2b5c89cf5a2af2ec9214adb2ba35b02cc75a48bd241a314a121ec"
 }
